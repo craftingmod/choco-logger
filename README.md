@@ -1,15 +1,16 @@
 # choco-logger
 
-To install dependencies:
+Logger utility for private use
 
-```bash
-bun install
+## Example 
+
+```ts
+import { ChocoLogger } from "choco-logger"
+
+ChocoLogger.configure({
+  defaultNamespace: "logger",
+})
+
+const logger = new ChocoLogger("Main")
+logger.info("Hello World!")
 ```
-
-To run:
-
-```bash
-bun run src/index.ts
-```
-
-This project was created using `bun init` in bun v1.3.7. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
