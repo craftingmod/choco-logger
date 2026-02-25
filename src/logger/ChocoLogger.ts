@@ -10,6 +10,7 @@ import {
   EdgeRightChar,
   getChalkColor,
   toStringSomething,
+  getCurrentYMD,
 } from "./LoggerUtil.ts"
 import type { ChalkInstance } from "chalk"
 import supportsColor from "supports-color"
@@ -196,6 +197,7 @@ export class ChocoLogger {
     })
     print(
       LogLevelMap[level].charAt(0).toUpperCase(), // I
+      getCurrentYMD(), // 2026-02-02
       getCurrentHMS(true), // 22:55:11
       deltaMsToString(timeDelta).padStart(6), // 1s (Delta)
       `[${this.tag}]`, // Tag

@@ -59,6 +59,14 @@ export function getCurrentHMS(useMs = false) {
   return `${hour}:${minute}:${sec}.${milliSec}`
 }
 
+export function getCurrentYMD() {
+  const date = new Date()
+  const year = pad2(date.getFullYear(), 4)
+  const month = pad2(date.getMonth()+1)
+  const day = pad2(date.getDate())
+  return `${year}-${month}-${day}`
+}
+
 /**
  * 1 -> 01 패딩
  */
